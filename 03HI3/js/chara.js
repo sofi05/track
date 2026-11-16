@@ -152,7 +152,7 @@ window.CHARA_CONFIG = {
     { name: 'Helia • PA', imgIcon: '20402', element: 'BIO', rarity: 5, role: 'GoI', have: false, status: 'available', version: '8.8', p: 2 },
 
     //====================================================================================================================
-    { name: 'Senadina', imgIcon: '20201', element: 'SD', rarity: 5, role: 'WS', have: false, status: 'available', version: '8.8', p: 2 },
+    { name: 'Senadina', imgIcon: '20201', element: 'SD', rarity: 5, role: 'WS', have: true, status: 'available', version: '8.8', p: 2 },
     { name: 'Thelema', imgIcon: '20501', element: 'MECH', rarity: 5, role: 'WoD', have: false, status: 'available', version: '8.4', p: 2 },
     { name: '"Lantern"', imgIcon: '20601', element: 'PSY', rarity: 5, role: 'WoD', have: true, p: 2 },
     { name: 'Songque', imgIcon: '20701', element: 'SD', rarity: 5, role: 'WoD', have: false, status: 'available', version: '8.6', p: 2 },

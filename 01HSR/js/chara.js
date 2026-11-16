@@ -28,6 +28,7 @@ window.CHARA_CONFIG = {
     { name: 'Qingque', imgIcon: '1201', element: 'quantum', gender: 'f', rarity: 4, area: ['txl'], role: 'eru', have: true },
     { name: 'Tingyun', imgIcon: '1202', element: 'thunder', gender: 'f', rarity: 4, area: ['txl'], role: 'harm', have: true },
     { name: 'Luocha', imgIcon: '1203', element: 'imaginary', gender: 'm', rarity: 5, area: ['txl'], role: 'abun', have: true },
+    { name: 'Jing Yuan', imgIcon: '1204', element: 'thunder', gender: 'm', rarity: 5, area: ['txl'], role: 'eru', have: true},
     { name: 'Blade', imgIcon: '1205', element: 'wind', gender: 'm', rarity: 5, area: ['txl','SH'], role: 'dest', have: true },
     { name: 'Sushang', imgIcon: '1206', element: 'physical', gender: 'f', rarity: 4, area: ['txl'], role: 'hunt', have: true },
     { name: 'Yukong', imgIcon: '1207', element: 'imaginary', gender: 'f', rarity: 4, area: ['txl'], role: 'harm', have: true },
@@ -80,7 +81,6 @@ window.CHARA_CONFIG = {
     { name: 'Astra Yao', imgIcon: 'Character_Astra_Yao_Icon', imgSprite: 'Character_Astra_Yao_Splash_Art', element: 'quantum', gender: 'f', rarity: 5 , area: ['ot'], role: 'harm', have: false, status: 'soon', version: '4.8', collab: true, collabStatus: ['mhy'], ph:1  },
     
     //DONT HAVE - ORGANIZED BY NUMBER
-    { name: 'Jing Yuan', imgIcon: '1204', element: 'thunder', gender: 'm', rarity: 5, area: ['txl'], role: 'eru', have: false, status: 'available', version: '4.7' },
     { name: 'Fu Xuan', imgIcon: '1208', element: 'quantum', gender: 'f', rarity: 5, area: ['txl'], role: 'prese', have: false, status: 'available', version: '4.2', perma: true },
     { name: 'Jingliu', imgIcon: '1212', element: 'ice', gender: 'f', rarity: 5, area: ['txl'], role: 'dest', have: false, status: 'available', version: '4.0', want: 2 },
     { name: 'Huohuo', imgIcon: '1217', element: 'wind', gender: 'f', rarity: 5, area: ['txl'], role: 'abun', have: false, status: 'available', version: '4.7', perma: true },
@@ -107,8 +107,8 @@ window.CHARA_CONFIG = {
     { name: 'Robin • Summeretto', imgIcon: '1512', element: 'wind', gender: 'f', rarity: 5, area: ['pena','astro'], role: 'reme', have: false, status: 'available', version: '4.5', ph: 1 },
     { name: 'Aventurine • WF', imgIcon: '1513', element: 'quantum', gender: 'm', rarity: 5, area: ['IPC','astro'], role: 'ela', have: false, status: 'available', version: '4.5', ph: 1 },
     
-     { name: 'Pearl', imgIcon: '1503', element: 'ice', gender: 'f', rarity: 5, area: ['plana','IPC'], role: 'ela', have: false, status: 'new', version: '4.6' },
-     { name: 'Aeon ★ Aha', imgIcon: '1511', element: 'quantum', gender: 'f', rarity: 5, area: ['plana'], role: 'ela', have: false, status: 'soon', version: '4.7', want: 2 },
+     { name: 'Pearl', imgIcon: '1503', element: 'ice', gender: 'f', rarity: 5, area: ['plana','IPC'], role: 'ela', have: false, status: 'available', version: '4.6' },
+     { name: 'Aeon ★ Aha', imgIcon: '1511', element: 'quantum', gender: 'f', rarity: 5, area: ['plana'], role: 'ela', have: true, status: 'new'},
     // ---------------------------------------------------------------------
     // TEMPLATE: copy the line, remove the // and delete the fields you do not need.
     // What every field means and its values: GUIDE.md.   Icon too close / too far: zoom, iconX, iconY (see GUIDE.md).

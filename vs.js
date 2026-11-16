@@ -7,10 +7,10 @@ window.GAME_VERSIONS = {
     },
 
   StarRail: { //https://irminsul.gg/hsr/banners
-    version: '4.6',
-      p1: '2026-10-07T00:00:00', p2: '2026-10-28T19:00:00',
-    date1vs:'4.7', date1: '2026-11-18T00:00:00', date1p2: '2026-12-02T19:00:00', 
-    date2vs:'4.8', date2: '2026-12-22T00:00:00', date2p2: '',
+    version: '4.7',
+      p1: '2026-11-18T00:00:00', p2: '2026-12-02T19:00:00',
+    date1vs:'4.8', date1: '2026-12-22T00:00:00', date1p2: '', 
+    date2vs:'5.0', date2: '', date2p2: '',
   },
   
   ZenlessZone: { //https://irminsul.gg/zzz/banners
