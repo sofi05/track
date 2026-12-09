@@ -35,7 +35,7 @@ window.CHARA_CONFIG = {
     { name: 'Phoenix', imgIcon: '1641', element: 'Fire', gender: 'f', rarity: 5, area: ['TQ'], have: true },
 
     //COLLAB
-    { name: 'Kafka', imgIcon: '1651', element: 'Electric', gender: 'f', rarity: 5, area: [''], have: false, status: 'new', version: '3.4', collab: true, collabStatus: ['mhy'], ph:1  },
+    { name: 'Kafka', imgIcon: '1651', element: 'Electric', gender: 'f', rarity: 5, area: [''], have: false, status: 'new', version: '3.4', want: 1, collab: true, collabStatus: ['mhy'], ph: 2 },
     { name: 'Robin', imgIcon: '1661', element: 'Ether', gender: 'f', rarity: 5, area: [''], have: true, status: 'new', collab: true, collabStatus: ['mhy'] },
 
     //DONT HAVE - ORGANIZED BY NUMBER
