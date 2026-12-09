@@ -32,11 +32,11 @@ window.CHARA_CONFIG = {
     { name: 'Zhao', imgIcon: '56', element: 'Ice', gender: 'f', rarity: 5, area: ['TQ'], have: true },
     { name: 'Pyrois', imgIcon: '63', imgSprite: ['=', '63_F', '63_M'], element: 'Ether', gender: '', rarity: 5, area: ['RP'], have: true },
     { name: 'Remielle', imgIcon: '67', element: 'Lumiflux', gender: 'f', rarity: 5, area: ['Ros','OE'], have: true },
-    { name: 'Phoenix', imgIcon: '1641', element: 'Fire', gender: 'f', rarity: 5, area: ['TQ'], have: true, status: 'new'},
+    { name: 'Phoenix', imgIcon: '1641', element: 'Fire', gender: 'f', rarity: 5, area: ['TQ'], have: true },
 
     //COLLAB
-    { name: 'Kafka', imgIcon: '1651', element: 'Electric', gender: 'f', rarity: 5, area: [''], have: false, status: 'soon', version: '3.4', collab: true, collabStatus: ['mhy'], ph:1  },
-    { name: 'Robin', imgIcon: '1661', element: 'Ether', gender: 'f', rarity: 5, area: [''], have: true, status: 'soon', version: '3.4', collab: true, collabStatus: ['mhy'], ph:1  },
+    { name: 'Kafka', imgIcon: '1651', element: 'Electric', gender: 'f', rarity: 5, area: [''], have: false, status: 'new', version: '3.4', collab: true, collabStatus: ['mhy'], ph:1  },
+    { name: 'Robin', imgIcon: '1661', element: 'Ether', gender: 'f', rarity: 5, area: [''], have: true, status: 'new', collab: true, collabStatus: ['mhy'] },
 
     //DONT HAVE - ORGANIZED BY NUMBER
     { name: 'Ellen', imgIcon: '21', element: 'Ice', gender: 'f', rarity: 5, area: ['LS'], have: false, status: 'available', version: '2.4', ph: 2 },
@@ -72,7 +72,7 @@ window.CHARA_CONFIG = {
     
     { name: 'Severian', imgIcon: '1631', element: 'Wind', gender: 'm', rarity: 5, area: ['NEPS'], have: false, status: 'new', version: '3.3', ph: 2 },
 
-    { name: 'Sunbringer', imgIcon: '1601', element: 'Fire', filterElement: '', gender: 'f', rarity: 5, area: ['OE','Ros'], have: true, status: 'soon', version: '3.4', ph: 1  },
+    { name: 'Sunbringer', imgIcon: '1601', element: 'Fire', filterElement: '', gender: 'f', rarity: 5, area: ['OE','Ros'], have: true, status: 'new' },
 
     { name: 'Secilia', element: 'Wind', gender: 'f', rarity: 5, area: [''], have: false, status: 'soon' },
     { name: 'Hugie', element: 'Ice', gender: 'f', rarity: 5, area: [''], have: false, status: 'soon' },
