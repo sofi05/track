@@ -13,11 +13,11 @@ const gameConfig = {
     { name: 'Manato', imgIcon: '51_01', have: true, rarity: 4 },
     { name: 'Shunguan', imgIcon: '55_01', have: false, rarity: 5 },
     { name: 'Aria', imgIcon: '57_01', imgSprite: ['=', '57_01_Form2'], have: false, rarity: 5 },
-    { name: 'Aria', imgIcon: '57_02', have: true, rarity: 5, status: 'new' },
+    { name: 'Aria', imgIcon: '57_02', have: true, rarity: 5 },
     { name: 'Sunna', imgIcon: '58_01', have: false, rarity: 5 },
-    { name: 'Sunna', imgIcon: '58_02', have: true, rarity: 5, status: 'new' },
+    { name: 'Sunna', imgIcon: '58_02', have: true, rarity: 5 },
     { name: 'Nangong Yu', imgIcon: '59_01', have: false, rarity: 5 },
-    { name: 'Nangong Yu', imgIcon: '59_02', have: true, rarity: 5, status: 'new' },
+    { name: 'Nangong Yu', imgIcon: '59_02', have: true, rarity: 5 },
     { name: 'Miyabi', imgIcon: '13_01', have: false, rarity: 5 },
     { name: 'Velina', imgIcon: '64_01', have: false, rarity: 5 },
     { name: 'Sigrid', imgIcon: '66_01', have: false, rarity: 5 },
@@ -25,9 +25,11 @@ const gameConfig = {
     { name: 'Remielle', imgIcon: '67_02', imgSprite: ['=', '67_03'], have: false, rarity: 5 },
 
     
-    { name: 'Phoenix', imgIcon: '1641_01', have: false, rarity: 5, status: 'soon' },
-    { name: 'Phoenix', imgIcon: '1641_02', have: false, rarity: 5, status: 'soon' },
-    { name: 'Severian', imgIcon: '1631_01', have: false, rarity: 5, status: 'soon' },
+    { name: 'Phoenix', imgIcon: '1641_01', have: false, rarity: 5, status: 'new' },
+    { name: 'Phoenix', imgIcon: '1641_02', have: false, rarity: 5, status: 'new' },
+    { name: 'Severian', imgIcon: '1631_01', have: false, rarity: 5, status: 'new' },
+    { name: 'Robin', imgIcon: '', have: false, rarity: 5, status: 'soon', collab: true, collabStatus: ['mhy'] },
+    { name: 'Sunbringer', imgIcon: '', have: false, rarity: 5, status: 'soon' },
     // ---------------------------------------------------------------------
     // TEMPLATE: copy a line, remove the // and fill it in.
     // { name: '', imgIcon: '', imgSprite: ['='], have: false, rarity: 4, status: 'new' },
@@ -43,7 +45,7 @@ const gameConfig = {
   },
 
   // The version this list is updated to (shows as a red "vers." pill under the title)
-  lastVersion: '3.2',
+  lastVersion: '3.3 / soon: 3.4',
 
   // Where the pictures are. Edit the folders here.
   pathPrefix: "../assets/charaid/Zenless/Outfit/IconRoleCrop",

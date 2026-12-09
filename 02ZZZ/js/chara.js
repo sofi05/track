@@ -36,7 +36,7 @@ window.CHARA_CONFIG = {
 
     //COLLAB
     { name: 'Kafka', imgIcon: '1651', element: 'Electric', gender: 'f', rarity: 5, area: [''], have: false, status: 'soon', version: '3.4', collab: true, collabStatus: ['mhy'], ph:1  },
-    { name: 'Robin', imgIcon: '1661', element: 'Ether', gender: 'f', rarity: 5, area: [''], have: false, status: 'soon', version: '3.4', collab: true, collabStatus: ['mhy'], ph:1  },
+    { name: 'Robin', imgIcon: '1661', element: 'Ether', gender: 'f', rarity: 5, area: [''], have: true, status: 'soon', version: '3.4', collab: true, collabStatus: ['mhy'], ph:1  },
 
     //DONT HAVE - ORGANIZED BY NUMBER
     { name: 'Ellen', imgIcon: '21', element: 'Ice', gender: 'f', rarity: 5, area: ['LS'], have: false, status: 'available', version: '2.4', ph: 2 },
@@ -72,7 +72,10 @@ window.CHARA_CONFIG = {
     
     { name: 'Severian', imgIcon: '1631', element: 'Wind', gender: 'm', rarity: 5, area: ['NEPS'], have: false, status: 'new', version: '3.3', ph: 2 },
 
-    { name: 'Sunbringer', imgIcon: '1601', element: 'Fire', filterElement: '', gender: 'f', rarity: 5, area: ['OE','Ros'], have: false, status: 'soon', version: '3.4', want: 1, ph: 1  },
+    { name: 'Sunbringer', imgIcon: '1601', element: 'Fire', filterElement: '', gender: 'f', rarity: 5, area: ['OE','Ros'], have: true, status: 'soon', version: '3.4', ph: 1  },
+
+    { name: 'Secilia', element: 'Wind', gender: '', rarity: 5, area: [''], have: false, status: 'soon', out: false },
+    { name: 'Hugie', element: 'Ice', gender: '', rarity: 5, area: [''], have: false, status: 'soon', out: false },
     // ---------------------------------------------------------------------
     // TEMPLATE: copy the line, remove the // and delete the fields you do not need.
     // What every field means and its values: GUIDE.md.   Icon too close / too far: zoom, iconX, iconY (see GUIDE.md).
