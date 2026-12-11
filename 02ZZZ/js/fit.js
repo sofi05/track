@@ -29,7 +29,7 @@ const gameConfig = {
     { name: 'Phoenix', imgIcon: '1641_02', have: false, rarity: 5, status: 'new' },
     { name: 'Severian', imgIcon: '1631_01', have: false, rarity: 5, status: 'new' },
     { name: 'Robin', imgIcon: '1661_01', have: false, rarity: 5, status: 'soon', collab: true, collabStatus: ['mhy'] },
-    { name: 'Sunbringer', imgIcon: '', have: false, rarity: 5, status: 'soon' },
+    { name: 'Sunbringer', imgIcon: '1601_01', imgSprite: ['=', '1601_01_Form2', '1601_01_Form3'], have: false, rarity: 5, status: 'soon' },
     // ---------------------------------------------------------------------
     // TEMPLATE: copy a line, remove the // and fill it in.
     // { name: '', imgIcon: '', imgSprite: ['='], have: false, rarity: 4, status: 'new' },
