@@ -104,8 +104,8 @@ window.CHARA_CONFIG = {
     { name: 'Evanescia', imgIcon: '1505', element: 'physical', gender: 'f', rarity: 5, area: ['plana'], role: 'ela', have: false, status: 'available', version: '4.6', ph: 1 },
     { name: 'Silver Wolf LV.999', imgIcon: '1506', element: 'imaginary', gender: 'f', rarity: 5, area: ['plana','SH'], role: 'ela', have: false, status: 'available', version: '4.7', ph: 1 },
 
-    { name: 'Robin • Summeretto', imgIcon: '1512', element: 'wind', gender: 'f', rarity: 5, area: ['pena','astro'], role: 'reme', have: false, status: 'soon', version: '4.8', ph: 1 },
-    { name: 'Aventurine • WF', imgIcon: '1513', element: 'quantum', gender: 'm', rarity: 5, area: ['IPC','astro'], role: 'ela', have: false, status: 'soon', version: '4.8', ph: 2 },
+    { name: 'Robin • Summeretto', imgIcon: '1512', element: 'wind', gender: 'f', rarity: 5, area: ['pena','astro'], role: 'reme', have: false, status: 'available', version: '4.8', ph: 1 },
+    { name: 'Aventurine • WF', imgIcon: '1513', element: 'quantum', gender: 'm', rarity: 5, area: ['IPC','astro'], role: 'ela', have: false, status: 'available', version: '4.8', ph: 2 },
     
      { name: 'Pearl', imgIcon: '1503', element: 'ice', gender: 'f', rarity: 5, area: ['plana','IPC'], role: 'ela', have: false, status: 'available', version: '4.6' },
      { name: 'Aeon ★ Aha', imgIcon: '1511', element: 'quantum', gender: 'f', rarity: 5, area: ['plana'], role: 'ela', have: true, status: 'new'},
