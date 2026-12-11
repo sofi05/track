@@ -40,7 +40,9 @@ const characters = [
   { name: 'Biggest Fan', have: false, rarity: '5' },
   { name: 'Ultra Jake', have: false, rarity: '5' },
 
-  { name: 'Ariel', have: false, rarity: '5' },
+  { name: 'Ariel', have: true, rarity: '5' },
+  { name: 'Sleepwalkerboo', have: false, rarity: '5', status: 'new' },
+  { name: 'Pom-Pom', have: false, rarity: '4', status: 'new' },
   //{ name: '', have: false, rarity: '', status: 'soon' },   // (what the fields mean: GUIDE.md > Supports page)
 ];
 
@@ -64,6 +66,6 @@ const page = {
 };
 
 // The version this list is updated to (red "vers." pill under the title). Change it when you update the list.
-const lastVersion = '3.3';
+const lastVersion = '3.4';
 
 Dex.initSupportPage({ characters, iconFolder: spriteFolder, spriteFolder, page, lastVersion, iconFit: 'contain' });

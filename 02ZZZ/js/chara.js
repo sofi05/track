@@ -70,7 +70,7 @@ window.CHARA_CONFIG = {
     { name: 'Roxy', imgIcon: '68', element: 'Wind', gender: 'f', rarity: 5, area: ['Ros'], have: false, status: 'available', version: '3.2', want: 2, ph: 2 },
     { name: 'Claret', imgIcon: '1611', element: 'Electric', gender: 'f', rarity: 5, area: ['Ros'], have: false, status: 'available', version: '3.2', ph: 1 },
     
-    { name: 'Severian', imgIcon: '1631', element: 'Wind', gender: 'm', rarity: 5, area: ['NEPS'], have: false, status: 'new', version: '3.3', ph: 2 },
+    { name: 'Severian', imgIcon: '1631', element: 'Wind', gender: 'm', rarity: 5, area: ['NEPS'], have: false, version: '3.3', ph: 2 },
 
     { name: 'Sunbringer', imgIcon: '1601', imgSprite: ['=', '1601_Form2', '1601_Form3'], element: 'Fire', filterElement: '', gender: 'f', rarity: 5, area: ['OE','Ros'], have: true, status: 'new' },
 

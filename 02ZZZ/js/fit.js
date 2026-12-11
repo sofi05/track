@@ -25,10 +25,10 @@ const gameConfig = {
     { name: 'Remielle', imgIcon: '67_02', imgSprite: ['=', '67_03'], have: false, rarity: 5 },
 
     
-    { name: 'Phoenix', imgIcon: '1641_01', have: false, rarity: 5, status: 'new' },
-    { name: 'Phoenix', imgIcon: '1641_02', have: false, rarity: 5, status: 'new' },
-    { name: 'Severian', imgIcon: '1631_01', have: false, rarity: 5, status: 'new' },
-    { name: 'Robin', imgIcon: '1661_01', have: false, rarity: 5, status: 'soon', collab: true, collabStatus: ['mhy'] },
+    { name: 'Phoenix', imgIcon: '1641_01', have: false, rarity: 5 },
+    { name: 'Phoenix', imgIcon: '1641_02', have: false, rarity: 5 },
+    { name: 'Severian', imgIcon: '1631_01', have: false, rarity: 5 },
+    { name: 'Robin', imgIcon: '1661_01', have: false, rarity: 5, status: 'new', collab: true, collabStatus: ['mhy'] },
     { name: 'Sunbringer', imgIcon: '1601_01', imgSprite: ['=', '1601_01_Form2', '1601_01_Form3'], have: false, rarity: 5, status: 'soon' },
     // ---------------------------------------------------------------------
     // TEMPLATE: copy a line, remove the // and fill it in.
@@ -45,7 +45,7 @@ const gameConfig = {
   },
 
   // The version this list is updated to (shows as a red "vers." pill under the title)
-  lastVersion: '3.3 / soon: 3.4',
+  lastVersion: '3.4',
 
   // Where the pictures are. Edit the folders here.
   pathPrefix: "../assets/charaid/Zenless/Outfit/IconRoleCrop",

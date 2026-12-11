@@ -10,7 +10,7 @@ const gameConfig = {
 
     { name: 'Himeko', imgIcon: '402_04_01', imgSprite: ['604_04_01', '6040', '6041'], have: false },
     
-    { name: 'FuHua', imgIcon: '612_04_01', imgSprite: ['606'], have: false, status: 'soon' },
+    { name: 'FuHua', imgIcon: '614_04_01', imgSprite: ['606', '60614_04_01'], have: false, status: 'soon' },
 
     { name: 'Durandal', imgIcon: '803_04_02', imgSprite: ['608'], have: false },
     

@@ -22,7 +22,7 @@ const characters = [
   { name: 'Chenxue', imgIcon: 'AstraMate_06', have: false, element: 'Fire_DMG', rarity: '5', p: 2 },
   { name: 'Youyun', imgIcon: 'AstraMate_07', have: false, element: 'Lightning_DMG', rarity: 5, p: 2 },
   { name: 'Senadina', imgIcon: 'AstraMate_08', have: false, element: 'Fire_DMG', rarity: 5, p: 2 }, 
-  { name: 'Vita', imgIcon: '', have: false, element: 'Ice_DMG', rarity: '5', p: 2, status: 'soon' },
+  { name: 'Vita', imgIcon: 'AstraMate_09', have: false, element: 'Ice_DMG', rarity: '5', p: 2, status: 'soon' },
   // Add more characters here  (what the fields mean: GUIDE.md > Supports page)
   // { name: '', imgIcon: '', imgSprite: ['='], have: false, element: '', rarity: '5', p: 2, status: 'soon' },
 ];
