@@ -74,8 +74,8 @@ window.CHARA_CONFIG = {
 
     { name: 'Sunbringer', imgIcon: '1601', imgSprite: ['=', '1601_Form2', '1601_Form3'], element: 'Fire', filterElement: '', gender: 'f', rarity: 5, area: ['OE','Ros'], have: true, status: 'new' },
 
-    { name: 'Secilia', imgIcon: 'Secilia', element: 'Wind', gender: 'f', rarity: 5, area: [''], have: false, status: 'soon' },
-    { name: 'Hugie', imgIcon: 'Hugie', element: 'Ice', gender: 'f', rarity: 5, area: [''], have: false, status: 'soon' },
+    { name: 'Secilia', imgIcon: 'Secilia', element: 'Wind', gender: 'f', rarity: 5, area: [''], have: false, status: 'soon', version: '3.5' },
+    { name: 'Hugie', imgIcon: 'Hugie', element: 'Ice', gender: 'f', rarity: 5, area: [''], have: false, status: 'soon', version: '3.5' },
     // ---------------------------------------------------------------------
     // TEMPLATE: copy the line, remove the // and delete the fields you do not need.
     // What every field means and its values: GUIDE.md.   Icon too close / too far: zoom, iconX, iconY (see GUIDE.md).
