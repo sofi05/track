@@ -5,10 +5,10 @@ window.CHARA_CONFIG = {
     { name: 'Belle', imgIcon: '33_02', gender: 'f', rarity: 5, have: true, outfit: true },
     { name: 'Belle', imgIcon: '33_03', gender: 'f', rarity: 5, have: true, outfit: true },
 
-    { name: 'Wise', imgIcon: '34', gender: 'm', rarity: 5, have: true, haveNote: '2P' },
-    { name: 'Wise', imgIcon: '34_01', gender: 'm', rarity: 5, have: true, outfit: true },
-    { name: 'Wise', imgIcon: '34_02', gender: 'm', rarity: 5, have: true, outfit: true },
-    { name: 'Wise', imgIcon: '34_03', gender: 'm', rarity: 5, have: true, outfit: true },
+    { name: 'Wise', imgIcon: '34', gender: 'm', rarity: 5, have: true, haveNote: 'HAVE (2P)' },
+    { name: 'Wise', imgIcon: '34_01', gender: 'm', rarity: 5, have: true, outfit: true, haveNote: 'HAVE (2P)' },
+    { name: 'Wise', imgIcon: '34_02', gender: 'm', rarity: 5, have: true, outfit: true, haveNote: 'HAVE (2P)' },
+    { name: 'Wise', imgIcon: '34_03', gender: 'm', rarity: 5, have: true, outfit: true, haveNote: 'HAVE (2P)' },
     // ---------------------------------------------------------------------
     // TEMPLATE: copy the line, remove the // and delete the fields you do not need.
     // What every field means: GUIDE.md. Same name on every line = one page (no gender switch).
