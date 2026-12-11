@@ -90,7 +90,7 @@ window.CHARA_CONFIG = {
     { name: 'Lingsha', imgIcon: '1222', element: 'fire', gender: 'f', rarity: 5, area: ['txl'], role: 'abun', have: false, status: 'available', version: '3.8', want: 1, ph: 2 },
     { name: 'Fugue', imgIcon: '1225', element: 'fire', gender: 'f', rarity: 5, area: ['txl'], role: 'nihi', have: false, status: 'available', version: '3.8', want: 2, ph: 2 },
 
-    { name: 'Robin', imgIcon: '1309', element: 'physical', gender: 'f', rarity: 5, area: ['pena'], role: 'harm', have: true, status: 'available', version: '4.7', perma: true },
+    { name: 'Robin', imgIcon: '1309', element: 'physical', gender: 'f', rarity: 5, area: ['pena'], role: 'harm', have: true, status: 'available' },
     { name: 'Sunday', imgIcon: '1313', element: 'imaginary', gender: 'm', rarity: 5, area: ['ae','pena'], role: 'harm', have: false, status: 'available', version: '4.2', want: 1, ph: 2 },
     { name: 'Jade', imgIcon: '1314', element: 'quantum', gender: 'f', rarity: 5, area: ['IPC','pena'], role: 'eru', have: false, status: 'available', version: '3.0' },
     { name: 'Rappa', imgIcon: '1317', element: 'imaginary', gender: 'f', rarity: 5, area: ['pena'], role: 'eru', have: false, status: 'available', version: '4.0', ph: 2 },
