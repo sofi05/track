@@ -72,7 +72,9 @@ window.CHARA_CONFIG = {
     
     { name: 'Severian', imgIcon: '1631', element: 'Wind', gender: 'm', rarity: 5, area: ['NEPS'], have: false, version: '3.3', ph: 2 },
 
-    { name: 'Sunbringer', imgIcon: '1601', imgSprite: ['=', '1601_Form2', '1601_Form3'], element: 'Fire', filterElement: '', gender: 'f', rarity: 5, area: ['OE','Ros'], have: true, status: 'new' },
+    { name: 'Sunbringer', imgIcon: '1601', imgSprite: ['='], element: 'Fire', filterElement: '', gender: 'f', rarity: 5, area: ['OE','Ros'], have: true, status: 'new' },
+    { name: 'Sunbringer 2', imgIcon: '1601_Form2', imgSprite: ['='], element: 'Fire', filterElement: '', gender: 'f', rarity: 5, area: ['OE','Ros'], have: true },
+    { name: 'Sunbringer 3', imgIcon: '1601_Form3', imgSprite: ['='], element: 'Fire', filterElement: '', gender: 'f', rarity: 5, area: ['OE','Ros'], have: true },
 
     { name: 'Secilia', imgIcon: 'Secilia', element: 'Wind', gender: 'f', rarity: 5, area: [''], have: false, status: 'soon', version: '3.5' },
     { name: 'Hugie', imgIcon: 'Hugie', element: 'Ice', gender: 'f', rarity: 5, area: [''], have: false, status: 'soon', version: '3.5' },
