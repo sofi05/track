@@ -9,6 +9,7 @@ const gameConfig = {
     { name: 'Hyacine', imgIcon: '1140901', have: false, rarity: 5, status: 'new' },
 
     { name: 'Aeon ★ Aha', imgIcon: '', have: false, rarity: 5, status: 'soon' },
+    { name: 'Yao Guang', imgIcon: '', have: false, rarity: 5, status: 'soon' },
     // ---------------------------------------------------------------------
     // TEMPLATE: copy a line, remove the // and fill it in.
     // { name: '', imgIcon: '', imgSprite: ['='], have: false, rarity: 5, status: 'soon' },
