@@ -7,6 +7,8 @@
    * Lines that all have the SAME name (Endministrator): one page, no switch, every gender together.
    A line with several elements (element: ['Pyro', 'Hydro']) gets a badge that flips through them.
    A character you do not have (have: false) gets a small dark-red "false" in the corner of its popup.
+   A line with have: true and  haveNote: 'ALT'  (any text) gets that text in green there instead (e.g. a character you can
+   only walk around with, '2P'). Change the line back to have: false when it does not apply.
    Needs: common.js, sprite-popup.js (loaded before this file).
    ===================================================================== */
 
@@ -26,7 +28,8 @@ let selectedGender = genders.includes('f') ? 'f' : genders[0];
 const isShown = (c) => singlePage || c.gender === selectedGender;
 
 // the corner note of the popup
-config.popupNote = (c) => (c.have ? '' : 'false');
+// have: false -> a small dark-red "false". have: true with a haveNote ('2P', 'ALT', 'PLAYABLE' ...) -> that text in green.
+config.popupNote = (c) => (c.have ? (c.haveNote ? { text: String(c.haveNote), tone: 'green' } : '') : 'false');
 
 // ---------------------------------------------------------------
 // Rendering

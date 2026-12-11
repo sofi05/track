@@ -5,7 +5,7 @@ window.CHARA_CONFIG = {
     { name: 'Belle', imgIcon: '33_02', gender: 'f', rarity: 5, have: true, outfit: true },
     { name: 'Belle', imgIcon: '33_03', gender: 'f', rarity: 5, have: true, outfit: true },
 
-    { name: 'Wise', imgIcon: '34', gender: 'm', rarity: 5, have: true },
+    { name: 'Wise', imgIcon: '34', gender: 'm', rarity: 5, have: true, haveNote: '2P' },
     { name: 'Wise', imgIcon: '34_01', gender: 'm', rarity: 5, have: true, outfit: true },
     { name: 'Wise', imgIcon: '34_02', gender: 'm', rarity: 5, have: true, outfit: true },
     { name: 'Wise', imgIcon: '34_03', gender: 'm', rarity: 5, have: true, outfit: true },

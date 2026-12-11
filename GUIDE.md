@@ -191,6 +191,8 @@ cannot get. The fields are the same as on the Characters page.
   **Main chara** button.
 - `element` can be a **list** (`element: ['Pyro', 'Hydro']`): the badge on the icon flips through the elements, on the home page, the Characters page, Supports and Main. The Element filter finds the line under each of its elements.
 - **false:** a dark-red `FALSE` pill in the corner of the popup picture when `have: false`.
+- **haveNote:** `have: true, haveNote: '2P'` (any text: `ALT`, `PLAYABLE`, `UNIQUE`...) = a green pill with that text in the corner of the popup
+  picture, in place of nothing. For a protagonist you only own in a limited way (ZZZ: Wise is a 2P you can walk with, not play). Back to `have: false` = the red `FALSE` again.
 - Zenless: if the picture is not in the folder the line says, the other folder is tried automatically.
 
 ---
