@@ -45,6 +45,7 @@ window.BDAY_CONFIG = {
     '04-03': ['Lohen'],
     '04-04': ['Aloy'],
     '04-07': ['Dehya'],
+    '04-09': ['Danica'],
     '04-10': ['Charlotte'],
     '04-11': ['Liuyun'],
     '04-17': ['Xiao'],
@@ -137,11 +138,14 @@ window.BDAY_CONFIG = {
     '12-18': ['Neuvillette'],
     '12-19': ['Layla'],
     '12-21': ['Dori'],
-    '12-22': ['Gaming'],
+    '12-22': ['Gaming', 'Anastasya'],
     '12-23': ['Illuga'],
     '12-29': ['Tighnari'],
     '12-31': ['Zhongli'],
     
+    //'x-x': ['Qingping'],  //soon
+    //'x-x': ['Pingmo'],  //soon
+
     // NOTE: these two are in chara.js but were missing here. Birthday not known yet (not released), so no date:
     //'x-x': ['Alice'],       //soon (hidden in chara.js: out:false)
     //'x-x': ['IlCapitano'],  //soon (hidden in chara.js: out:false)

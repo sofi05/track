@@ -49,6 +49,7 @@ window.CHARA_CONFIG = {
     { name: 'Sparkle', imgIcon: '1306', element: 'quantum', gender: 'f', rarity: 5, area: ['plana','pena'], role: 'harm', have: true },
     { name: 'Black Swan', imgIcon: '1307', element: 'wind', gender: 'f', rarity: 5, area: ['pena'], role: 'nihi', have: true },
     { name: 'Acheron', imgIcon: '1308', element: 'thunder', gender: 'f', rarity: 5, area: ['pena'], role: 'nihi', have: true },
+    { name: 'Robin', imgIcon: '1309', element: 'physical', gender: 'f', rarity: 5, area: ['pena'], role: 'harm', have: true },
     { name: 'Firefly', imgIcon: '1310', element: 'fire', gender: 'f', rarity: 5, area: ['SH'], role: 'dest', have: true },
     { name: 'Misha', imgIcon: '1312', element: 'ice', gender: 'm', rarity: 4, area: ['pena'], role: 'dest', have: true },
     { name: 'Boothill', imgIcon: '1315', element: 'physical', gender: 'm', rarity: 5, area: ['pena'], role: 'hunt', have: true },
@@ -90,7 +91,6 @@ window.CHARA_CONFIG = {
     { name: 'Lingsha', imgIcon: '1222', element: 'fire', gender: 'f', rarity: 5, area: ['txl'], role: 'abun', have: false, status: 'available', version: '3.8', want: 1, ph: 2 },
     { name: 'Fugue', imgIcon: '1225', element: 'fire', gender: 'f', rarity: 5, area: ['txl'], role: 'nihi', have: false, status: 'available', version: '3.8', want: 2, ph: 2 },
 
-    { name: 'Robin', imgIcon: '1309', element: 'physical', gender: 'f', rarity: 5, area: ['pena'], role: 'harm', have: true, status: 'available' },
     { name: 'Sunday', imgIcon: '1313', element: 'imaginary', gender: 'm', rarity: 5, area: ['ae','pena'], role: 'harm', have: false, status: 'available', version: '4.2', want: 1, ph: 2 },
     { name: 'Jade', imgIcon: '1314', element: 'quantum', gender: 'f', rarity: 5, area: ['IPC','pena'], role: 'eru', have: false, status: 'available', version: '3.0' },
     { name: 'Rappa', imgIcon: '1317', element: 'imaginary', gender: 'f', rarity: 5, area: ['pena'], role: 'eru', have: false, status: 'available', version: '4.0', ph: 2 },
@@ -101,14 +101,17 @@ window.CHARA_CONFIG = {
     { name: 'Cyrene', imgIcon: '1415', element: 'ice', gender: 'f', rarity: 5, area: ['amp'], role: 'reme', have: false, status: 'available', version: '4.3', want: 2 },
     
     { name: 'Sparxie', imgIcon: '1501', element: 'fire', gender: 'f', rarity: 5, area: ['plana'], role: 'ela', have: false, status: 'available', version: '4.7', want: 2, ph: 1 },
+    { name: 'Pearl', imgIcon: '1503', element: 'ice', gender: 'f', rarity: 5, area: ['plana','IPC'], role: 'ela', have: false, status: 'available', version: '4.6' },
     { name: 'Evanescia', imgIcon: '1505', element: 'physical', gender: 'f', rarity: 5, area: ['plana'], role: 'ela', have: false, status: 'available', version: '4.6', ph: 1 },
     { name: 'Silver Wolf LV.999', imgIcon: '1506', element: 'imaginary', gender: 'f', rarity: 5, area: ['plana','SH'], role: 'ela', have: false, status: 'available', version: '4.7', ph: 1 },
-
     { name: 'Robin • Summeretto', imgIcon: '1512', element: 'wind', gender: 'f', rarity: 5, area: ['pena','astro'], role: 'reme', have: false, status: 'available', version: '4.8', ph: 1 },
     { name: 'Aventurine • WF', imgIcon: '1513', element: 'quantum', gender: 'm', rarity: 5, area: ['IPC','astro'], role: 'ela', have: false, status: 'available', version: '4.8', ph: 2 },
     
-     { name: 'Pearl', imgIcon: '1503', element: 'ice', gender: 'f', rarity: 5, area: ['plana','IPC'], role: 'ela', have: false, status: 'available', version: '4.6' },
      { name: 'Aeon ★ Aha', imgIcon: '1511', element: 'quantum', gender: 'f', rarity: 5, area: ['plana'], role: 'ela', have: true, status: 'new'},
+
+     { name: 'Firefly • Afterflare', imgIcon: '', element: 'Fire', gender: 'f', rarity: 5, area: [''], role: 'fin', have: false, status: 'soon', version: '5.0',  ph: 1 },
+     { name: 'TB • Finality', imgIcon: '', imgSprite: ['='], element: 'wind', gender: ['f','m'], rarity: 5, area: [''], role: 'fin', have: false, status: 'soon', version: '5.0', want: 1, ph: 1},
+     { name: 'Hearthlorn', imgIcon: '', element: 'physical', gender: 'm', rarity: 5, area: [''], role: 'harm', have: false, status: 'soon', version: '5.0', want: 2, ph: 1},
     // ---------------------------------------------------------------------
     // TEMPLATE: copy the line, remove the // and delete the fields you do not need.
     // What every field means and its values: GUIDE.md.   Icon too close / too far: zoom, iconX, iconY (see GUIDE.md).

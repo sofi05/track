@@ -40,7 +40,7 @@ const gameConfig = {
   },
 
   // The version this list is updated to (shows as a red "vers." pill under the title)
-  lastVersion: '7.1',
+  lastVersion: '7.1 | soon: 7.4',
 
   // Where the pictures are. Edit the folders here.
   pathPrefix: "../assets/charaid/Genshin/Outfit/UI_AvatarIcon_",

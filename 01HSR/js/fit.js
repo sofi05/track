@@ -4,11 +4,11 @@ const gameConfig = {
     { name: 'Firefly', imgIcon: '1131001', have: false, rarity: 5 },
     { name: 'Ruan Mei', imgIcon: '1130301', have: true, rarity: 5 },
     { name: 'Castorice', imgIcon: '1140701', have: false, rarity: 5 },
+    { name: 'Hyacine', imgIcon: '1140901', have: false, rarity: 5 },
     { name: 'Sparxie', imgIcon: '1150101', have: false, rarity: 5 },
     { name: 'Evanescia', imgIcon: '1150501', have: true, rarity: 5 },
-    { name: 'Hyacine', imgIcon: '1140901', have: false, rarity: 5 },
-
     { name: 'Aeon ★ Aha', imgIcon: '1151101', have: false, rarity: 5, status: 'new' },
+
     { name: 'Yao Guang', imgIcon: '', have: false, rarity: 5, status: 'soon' },
     // ---------------------------------------------------------------------
     // TEMPLATE: copy a line, remove the // and fill it in.

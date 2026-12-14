@@ -134,16 +134,20 @@ window.CHARA_CONFIG = {
     { name: 'Vodyanitsa', element: 'Hydro', gender: 'f', rarity: 5, area: ['snez'], have: false, status: 'available', version: '7.1', want: 2, ph: 1 },
 
     { name: 'Mitya', element: 'Electro', gender: 'm', rarity: 5, area: ['snez'], have: false, status: 'new', version: '7.2', want: 1, ph: 1 },
-    { name: 'Valeriy', element: 'Electro', gender: 'm', rarity: 4, area: ['snez'], have: true, status: 'new', version: '7.2', ph: 1 },
+    { name: 'Valeriy', element: 'Electro', gender: 'm', rarity: 4, area: ['snez'], have: true, status: 'new' },
 
     //confirmed next
     { name: 'Anastasya', element: 'Cryo', gender: 'f', rarity: 5, area: ['snez'], have: false, status: 'soon', version: '7.3', want: 1, ph: 1 },
     { name: 'Danica', element: 'Electro', gender: 'f', rarity: 5, area: ['snez'], have: false, status: 'soon', version: '7.3', ph: 1 },
 
+    { name: 'Pingmo', element: 'Hydro', gender: 'f', rarity: 5, area: ['liy'], have: false, status: 'soon', version: '7.4', ph: 1 },
+    { name: 'Qingping', element: 'Cryo', gender: 'f', rarity: 5, area: [''], have: false, status: 'soon', version: '7.4', ph: 1 },
 
 
     { name: 'Alice', element: 'Pyro', gender: 'f', rarity: 5, area: ['bey'], have: false, status: 'soon', out: false },
+    { name: 'Noy', element: '', gender: 'm', rarity: 5, area: ['snez'], have: false, status: 'soon', out: false },
     { name: 'IlCapitano', element: 'Cryo', gender: 'm', rarity: 5, area: ['khae','snez','nat'], have: false, status: 'soon', out: false },
+
     
 
     // ---------------------------------------------------------------------

@@ -23,13 +23,15 @@ const gameConfig = {
     { name: 'Sigrid', imgIcon: '66_01', have: false, rarity: 5 },
     { name: 'Remielle', imgIcon: '67_01', have: false, rarity: 5 },
     { name: 'Remielle', imgIcon: '67_02', imgSprite: ['=', '67_03'], have: false, rarity: 5 },
-
-    
     { name: 'Phoenix', imgIcon: '1641_01', have: false, rarity: 5 },
     { name: 'Phoenix', imgIcon: '1641_02', have: false, rarity: 5 },
     { name: 'Severian', imgIcon: '1631_01', have: false, rarity: 5 },
+
+
     { name: 'Robin', imgIcon: '1661_01', have: false, rarity: 5, status: 'new', collab: true, collabStatus: ['mhy'] },
-    { name: 'Sunbringer', imgIcon: '1601_01', imgSprite: ['=', '1601_01_Form2', '1601_01_Form3'], have: false, rarity: 5, status: 'soon' },
+    { name: 'Sunbringer', imgIcon: '1601_01', have: false, rarity: 5, status: 'new' },
+    { name: 'Sunbringer', imgIcon: '1602_01', have: false, rarity: 5, status: 'new' },
+    { name: 'Sunbringer', imgIcon: '1603_01', have: false, rarity: 5, status: 'new' },
     // ---------------------------------------------------------------------
     // TEMPLATE: copy a line, remove the // and fill it in.
     // { name: '', imgIcon: '', imgSprite: ['='], have: false, rarity: 4, status: 'new' },

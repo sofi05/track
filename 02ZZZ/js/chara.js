@@ -69,15 +69,12 @@ window.CHARA_CONFIG = {
     { name: 'Sigrid', imgIcon: '66', element: 'Ice', gender: 'f', rarity: 5, area: ['Ros'], have: false, status: 'available', version: '3.1', ph: 2 },
     { name: 'Roxy', imgIcon: '68', element: 'Wind', gender: 'f', rarity: 5, area: ['Ros'], have: false, status: 'available', version: '3.2', want: 2, ph: 2 },
     { name: 'Claret', imgIcon: '1611', element: 'Electric', gender: 'f', rarity: 5, area: ['Ros'], have: false, status: 'available', version: '3.2', ph: 1 },
-    
     { name: 'Severian', imgIcon: '1631', element: 'Wind', gender: 'm', rarity: 5, area: ['NEPS'], have: false, version: '3.3', ph: 2 },
 
-    { name: 'Sunbringer', imgIcon: '1601', imgSprite: ['='], element: 'Fire', filterElement: '', gender: 'f', rarity: 5, area: ['OE','Ros'], have: true, status: 'new' },
-    { name: 'Sunbringer 2', imgIcon: '1601_Form2', imgSprite: ['='], element: 'Fire', filterElement: '', gender: 'f', rarity: 5, area: ['OE','Ros'], have: true },
-    { name: 'Sunbringer 3', imgIcon: '1601_Form3', imgSprite: ['='], element: 'Fire', filterElement: '', gender: 'f', rarity: 5, area: ['OE','Ros'], have: true },
+    { name: 'Sunbringer', imgIcon: '1601', imgSprite: ['=', '1602', '1603'], imgIcons: ['=', '1602', '1603'], element: 'Fire', filterElement: '', gender: 'f', rarity: 5, area: ['OE','Ros'], have: true, status: 'new' },
 
-    { name: 'Secilia', imgIcon: 'Secilia', element: 'Wind', gender: 'f', rarity: 5, area: [''], have: false, status: 'soon', version: '3.5' },
-    { name: 'Hugie', imgIcon: 'Hugie', element: 'Ice', gender: 'f', rarity: 5, area: [''], have: false, status: 'soon', version: '3.5' },
+    { name: 'Cecilia', imgIcon: 'Secilia', element: 'Wind', gender: 'f', rarity: 5, area: ['SS'], have: false, status: 'soon', version: '3.5', ph:1 },
+    { name: 'Hugie', imgIcon: 'Hugie', element: 'Ice', gender: 'f', rarity: 5, area: [''], have: false, status: 'soon', version: '3.5',ph:1 },
     // ---------------------------------------------------------------------
     // TEMPLATE: copy the line, remove the // and delete the fields you do not need.
     // What every field means and its values: GUIDE.md.   Icon too close / too far: zoom, iconX, iconY (see GUIDE.md).

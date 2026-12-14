@@ -414,6 +414,12 @@
       img.onerror = null; // avoid an endless loop if the fallback is missing too
       img.src = fallbackIcon(config, c);
     };
+    // imgIcons: ['=', '1601_Form2', '1601_Form3']  ('=' = imgIcon) -> the icon flips between these pictures (like an outfit card)
+    const iconIds = c.imgIcons ? [].concat(c.imgIcons) : [];
+    if (iconIds.length > 1) {
+      const urls = iconIds.map((id) => (String(id).trim() === '=' ? config.getIconPath(c) : config.getIconPath({ ...c, imgIcon: String(id).trim() })));
+      Dex.cycleImage(img, urls, fallbackIcon(config, c));
+    }
     container.appendChild(img);
 
     const badge = config.getElementPath ? Dex.elementBadge(c, (e) => config.getElementPath({ ...c, element: e })) : null; // no element = no badge
